@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080611">
+<title>For Nadu Bainchod ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ background:#080611;
+ color:white;
+ font-family:Poppins,sans-serif;
+ overflow:hidden;
+ min-height:100vh;
+}
+
+#universe{
+ position:fixed;
+ inset:0;
+ overflow:hidden;
+ pointer-events:none;
+ z-index:0;
+}
+
+.aurora{
+ position:absolute;
+ width:450px;height:450px;
+ border-radius:50%;
+ filter:blur(110px);
+ opacity:.2;
+ animation:aurora 9s ease-in-out infinite alternate;
+}
+.a1{background:#9a35ff;top:-200px;left:-150px}
+.a2{background:#ff398e;bottom:-230px;right:-150px;animation-delay:3s}
+.a3{background:#4c51ff;top:40%;left:45%;animation-delay:5s}
+
+@keyframes aurora{
+ to{transform:translate(100px,80px) scale(1.3)}
+}
+
+.star{
+ position:absolute;
+ width:2px;height:2px;
+ background:#fff;
+ border-radius:50%;
+ box-shadow:0 0 8px white;
+ animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+ from{opacity:.1;transform:scale(.5)}
+ to{opacity:1;transform:scale(2)}
+}
+
+.floating{
+ position:absolute;
+ bottom:-60px;
+ animation:floatUp linear forwards;
+ opacity:0;
+}
+
+@keyframes floatUp{
+ 10%{opacity:.8}
+ 100%{transform:translateY(-115vh) rotate(360deg);opacity:0}
+}
+
+#progress{
+ position:fixed;
+ top:0;left:0;
+ width:0;height:3px;
+ background:linear-gradient(90deg,#b46bff,#ff85bc,#f5d18d);
+ z-index:20;
+ transition:width 1s;
+}
+
+#app{
+ position:relative;
+ z-index:2;
+ min-height:100svh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ padding:25px 18px;
+}
+
+.scene{
+ display:none;
+ width:100%;
+ max-width:650px;
+ text-align:center;
+}
+
+.scene.active{
+ display:block;
+ animation:sceneIn 1.3s cubic-bezier(.2,.7,.2,1) both;
+}
+
+@keyframes sceneIn{
+ from{opacity:0;transform:translateY(35px) scale(.95);filter:blur(8px)}
+ to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+}
+
+.overline{
+ font-size:10px;
+ letter-spacing:5px;
+ color:#c6a3e9;
+ text-transform:uppercase;
+ margin-bottom:25px;
+}
+
+.heading{
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(42px,11vw,77px);
+ line-height:1.08;
+ font-weight:500;
+}
+
+.shine{
+ background:linear-gradient(120deg,#fff,#ffadd8,#c8a2ff,#fff1c6);
+ -webkit-background-clip:text;
+ background-clip:text;
+ color:transparent;
+ background-size:200%;
+ animation:shine 5s linear infinite;
+}
+
+@keyframes shine{
+ to{background-position:200%}
+}
+
+.sub{
+ color:#c7b9d2;
+ font-size:13px;
+ line-height:2;
+ margin-top:18px;
+ font-weight:300;
+}
+
+.pulseHeart{
+ font-size:85px;
+ display:block;
+ margin:20px auto;
+ animation:pulse 1.5s ease-in-out infinite;
+ filter:drop-shadow(0 0 20px #ff5da8);
+}
+
+@keyframes pulse{
+ 0%,100%{transform:scale(1)}
+ 15%{transform:scale(1.2)}
+ 30%{transform:scale(1)}
+ 45%{transform:scale(1.12)}
+}
+
+.orb{
+ width:190px;height:190px;
+ border-radius:50%;
+ margin:30px auto;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:75px;
+ background:radial-gradient(circle,#ffb6dd44,#a65bff15 50%,transparent 72%);
+ border:1px solid #ffb9e955;
+ box-shadow:0 0 60px #c35bff40,inset 0 0 35px #ffb2e933;
+ animation:orb 4s ease-in-out infinite;
+}
+
+@keyframes orb{
+ 50%{transform:scale(1.08);box-shadow:0 0 100px #ef7cdb77}
+}
+
+.story{
+ font-family:'Cormorant Garamond',serif;
+ font-size:30px;
+ line-height:1.5;
+ color:#ffe3f6;
+}
+
+.story span{color:#ff9fd0}
+
+.btn{
+ border:1px solid #e5a9ff66;
+ background:linear-gradient(120deg,#8d46c5,#d14d9b);
+ color:white;
+ padding:15px 30px;
+ border-radius:40px;
+ font-family:inherit;
+ font-size:11px;
+ letter-spacing:2px;
+ margin-top:35px;
+ cursor:pointer;
+ box-shadow:0 0 30px #b75cdd44;
+ transition:.3s;
+}
+
+.btn:hover{
+ transform:translateY(-4px);
+ box-shadow:0 0 40px #d86cff99;
+}
+
+.glass{
+ background:linear-gradient(140deg,#ffffff12,#ffffff03);
+ border:1px solid #e8baff35;
+ border-radius:25px;
+ padding:30px 22px;
+ backdrop-filter:blur(15px);
+ box-shadow:0 0 60px #b75bff13,inset 0 0 25px #ffffff05;
+}
+
+.typing{
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(25px,7vw,39px);
+ color:#ffe5f6;
+ line-height:1.5;
+ min-height:100px;
+}
+
+.gift{
+ font-size:105px;
+ margin:35px auto;
+ cursor:pointer;
+ display:block;
+ filter:drop-shadow(0 0 25px #ffb0dd);
+ animation:gift 2s infinite ease-in-out;
+}
+
+@keyframes gift{
+ 0%,100%{transform:translateY(0) rotate(-4deg)}
+ 50%{transform:translateY(-15px) rotate(4deg)}
+}
+
+.year{
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(100px,26vw,160px);
+ font-weight:700;
+ line-height:1;
+ background:linear-gradient(130deg,#fff5c9,#e8b45b,#ffacd8);
+ background-clip:text;
+ -webkit-background-clip:text;
+ color:transparent;
+ filter:drop-shadow(0 0 25px #f2b76e88);
+}
+
+#final{
+ max-width:700px;
+ max-height:91svh;
+ overflow-y:auto;
+ scrollbar-width:thin;
+ scrollbar-color:#bd82d7 transparent;
+ padding:15px 0 30px;
+}
+
+.letter{
+ text-align:left;
+ padding:25px 21px;
+ margin-top:28px;
+ border-radius:22px;
+ border:1px solid #ffb6d943;
+ background:linear-gradient(145deg,#ffffff0c,#e45aa10a);
+ box-shadow:0 0 45px #d66aa71a;
+}
+
+.letter h2{
+ font-family:'Cormorant Garamond',serif;
+ color:#ffb9df;
+ font-size:30px;
+ text-align:center;
+ margin-bottom:22px;
+}
+
+.letter p{
+ font-size:13px;
+ color:#f4e5f2;
+ line-height:2.15;
+ white-space:pre-line;
+}
+
+.signature{
+ text-align:center;
+ font-family:'Cormorant Garamond',serif;
+ font-size:25px;
+ color:#ffadd7;
+ margin-top:25px;
+}
+
+#fireworks{
+ position:fixed;
+ inset:0;
+ width:100%;height:100%;
+ z-index:10;
+ pointer-events:none;
+}
+
+#music{
+ position:fixed;
+ z-index:25;
+ top:15px;right:15px;
+ background:#ffffff0b;
+ border:1px solid #ffffff35;
+ color:white;
+ border-radius:30px;
+ padding:10px 14px;
+ font-size:10px;
+ cursor:pointer;
+}
+
+@media(max-height:650px){
+ #app{align-items:flex-start}
+ .scene{padding-top:30px}
+ .btn{margin-top:20px}
+}
+</style>
+</head>
+
+<body>
+
+<div id="universe">
+ <div class="aurora a1"></div>
+ <div class="aurora a2"></div>
+ <div class="aurora a3"></div>
+</div>
+
+<div id="progress"></div>
+<canvas id="fireworks"></canvas>
+
+<button id="music" onclick="musicToggle()">♫ MUSIC OFF</button>
+
+<div id="app">
+
+<!-- SCENE 1 -->
+<section class="scene active" id="scene1">
+
+ <div class="overline">A moment • A feeling • A story</div>
+
+ <div class="orb">💔</div>
+
+ <h1 class="heading shine">
+ Not every story<br>is perfect...
+ </h1>
+
+ <p class="sub">
+ But some stories are too beautiful<br>
+ to end. 🥺
+ </p>
+
+ <button class="btn" onclick="go(2)">
+ DISCOVER THE STORY ✨
+ </button>
+
+</section>
+
+<!-- SCENE 2 -->
+<section class="scene" id="scene2">
+
+ <div class="overline">Somewhere in the universe...</div>
+
+ <span class="pulseHeart">❤️‍🩹</span>
+
+ <div class="typing" id="type1"></div>
+
+ <p class="sub">
+ Some people become memories<br>
+ that time cannot erase.
+ </p>
+
+ <button class="btn" onclick="go(3)">NEXT CHAPTER →</button>
+
+</section>
+
+<!-- SCENE 3 -->
+<section class="scene" id="scene3">
+
+ <div class="overline">A beautiful feeling</div>
+
+ <div class="orb">💗</div>
+
+ <div class="story">
+ Sometimes it's not about<br>
+ saying <span>"I care"</span>...<br><br>
+ It's about staying,<br>
+ even when things get difficult.
+ </div>
+
+ <button class="btn" onclick="go(4)">CONTINUE ♡</button>
+
+</section>
+
+<!-- SCENE 4 -->
+<section class="scene" id="scene4">
+
+ <div class="overline">A thousand little moments</div>
+
+ <div class="glass">
+
+ <div style="font-size:55px;margin-bottom:20px">🌹</div>
+
+ <div class="story">
+ Little arguments.<br>
+ Silly conversations.<br>
+ Endless laughter.<br>
+ A few misunderstandings.<br><br>
+ <span>And countless memories...</span>
+ </div>
+
+ </div>
+
+ <button class="btn" onclick="go(5)">THERE IS MORE... 🥹</button>
+
+</section>
+
+<!-- SCENE 5 -->
+<section class="scene" id="scene5">
+
+ <div class="overline">Beyond every argument</div>
+
+ <span class="pulseHeart">🫂</span>
+
+ <h1 class="heading shine">
+ Still Here.<br>
+ Still Together.
+ </h1>
+
+ <p class="sub">
+ Not because everything was perfect,<br>
+ but because the bond was worth keeping.
+ </p>
+
+ <button class="btn" onclick="go(6)">ONE LAST SURPRISE ✨</button>
+
+</section>
+
+<!-- SCENE 6 -->
+<section class="scene" id="scene6">
+
+ <div class="overline">A little something from the heart</div>
+
+ <h1 class="heading shine">For You...</h1>
+
+ <p class="sub">
+ Some feelings are better expressed<br>
+ through a little surprise.
+ </p>
+
+ <span class="gift" onclick="giftOpen()">🎁</span>
+
+ <p style="font-size:10px;letter-spacing:3px;color:#d8b3ef">
+ TOUCH THE GIFT
+ </p>
+
+</section>
+
+<!-- SCENE 7 -->
+<section class="scene" id="scene7">
+
+ <div class="overline">A new chapter begins...</div>
+
+ <div class="orb">✨</div>
+
+ <h1 class="heading shine">And Finally...</h1>
+
+ <p class="sub">
+ A brand new beginning is waiting.<br>
+ Are you ready?
+ </p>
+
+ <button class="btn" onclick="celebrate()">
+ OPEN THE MAGIC 🎆
+ </button>
+
+</section>
+
+<!-- FINAL SCENE -->
+<section class="scene" id="final">
+
+ <div class="overline">A new chapter • A beautiful friendship</div>
+
+ <h1 class="heading shine">HAPPY NEW YEAR</h1>
+
+ <div class="year">2027</div>
+
+ <div style="font-size:32px;margin:20px">
+ 🎆 ✨ 🥂 ❤️
+ </div>
+
+ <h2 style="font-family:'Cormorant Garamond';font-size:30px;color:#ffc0e3">
+ For My Nadu Bainchod 🥹
+ </h2>
+
+ <p style="margin-top:12px">
+ Another year, another chapter,<br>
+ but the same crazy friendship! ❤️
+ </p>
+
+ <div class="letter">
+
+ <h2>To My Favourite Nadu Bainchod 😭❤️</h2>
+
+ <p>Happy New Year madarchod 😒
+
+Koto jhogra hoise, koto bar friendship sesh hote hoteo hoy nai, koto kichu hoise, but shesh porjonto amra ekhono eksathei achi 🙂 🙌🏻
+
+Jani ami toke sobsomoy ulta palta kotha bole birokto kori, majhe majhe tor matha kharap kore dei, but ki ar korbi, amk sojjo kora chara tor ar kono way nai hehe...!!🙂
+
+Anyway, notun bochore valo thakis, sustho thakis, life e onek kichu achieve koris. Tor sob iccha puron hok. Ar ei notun bochor o amar faltu kotha shonar dhoirjo ta jeno tor thake. 😭
+
+Jai hok, amader jhogra, rag, oviman sobkichur poreo friendship ta emon e thakuk. Notun bochoreo amar ei paglamigula sojjo koris 🙂🫶🏻
+
+Happy New Year once again, madarchod! 😭❤️</p>
+
+ <div class="signature">
+ Always keep smiling, Nadu... 🥹💗
+ </div>
+
+ </div>
+
+ <div style="font-family:'Cormorant Garamond';font-size:28px;color:#ffb9de;margin-top:30px">
+ Some bonds are simply unforgettable.
+ </div>
+
+ <div style="font-size:30px;margin:25px">
+ 💗 🫂 🌹 ✨
+ </div>
+
+ <p style="font-size:10px;letter-spacing:3px">
+ MADE WITH LOVE & EMOTIONS
+ </p>
+
+</section>
+
+</div>
+
+<script>
+
+// STARRY SKY
+const universe=document.getElementById('universe');
+
+for(let i=0;i<110;i++){
+ const s=document.createElement('div');
+ s.className='star';
+ s.style.left=Math.random()*100+'%';
+ s.style.top=Math.random()*100+'%';
+ s.style.animationDelay=Math.random()*4+'s';
+ universe.appendChild(s);
+}
+
+// FLOATING EMOTIONS
+const emojis=['💗','✨','🌹','💕','🦋','❤️','🌸','💫'];
+
+function floatEmotions(count=12){
+ for(let i=0;i<count;i++){
+  let e=document.createElement('div');
+  e.className='floating';
+  e.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+  e.style.left=Math.random()*100+'%';
+  e.style.fontSize=(15+Math.random()*22)+'px';
+  e.style.animationDuration=(6+Math.random()*7)+'s';
+  universe.appendChild(e);
+  setTimeout(()=>e.remove(),14000);
+ }
+}
+
+setInterval(()=>floatEmotions(3),1100);
+
+// TYPEWRITER
+const sentence="And somehow... some people become a part of our lives in ways we never expected. ❤️";
+let typed=false;
+
+function typeText(){
+ if(typed)return;
+ typed=true;
+ let i=0;
+ let el=document.getElementById('type1');
+ let timer=setInterval(()=>{
+  el.textContent=sentence.substring(0,i);
+  i++;
+  if(i>sentence.length)clearInterval(timer);
+ },65);
+}
+
+// SCENE CONTROL
+let active=1;
+
+function go(n){
+ let old=document.getElementById('scene'+active);
+ old.classList.add('fade');
+
+ setTimeout(()=>{
+  old.classList.remove('active','fade');
+  active=n;
+
+  document.getElementById('scene'+n).classList.add('active');
+  document.getElementById('progress').style.width=(n/8*100)+'%';
+
+  if(n===2)typeText();
+  floatEmotions(15);
+
+ },500);
+
+ window.scrollTo(0,0);
+}
+
+// GIFT
+function giftOpen(){
+ let g=document.querySelector('.gift');
+ g.style.transform='scale(1.7) rotate(20deg)';
+ g.style.transition='1s';
+ floatEmotions(40);
+ setTimeout(()=>go(7),900);
+}
+
+// FIREWORKS
+const canvas=document.getElementById('fireworks');
+const ctx=canvas.getContext('2d');
+
+let W,H;
+let sparks=[];
+let activeFireworks=false;
+
+function resize(){
+ W=canvas.width=window.innerWidth;
+ H=canvas.height=window.innerHeight;
+}
+
+resize();
+window.addEventListener('resize',resize);
+
+function explode(x,y){
+ for(let i=0;i<85;i++){
+  let angle=Math.random()*Math.PI*2;
+  let speed=Math.random()*5+1;
+
+  sparks.push({
+   x,y,
+   vx:Math.cos(angle)*speed,
+   vy:Math.sin(angle)*speed,
+   life:1,
+   hue:Math.random()*360
+  });
+ }
+}
+
+function draw(){
+ if(!activeFireworks)return;
+
+ ctx.clearRect(0,0,W,H);
+
+ for(let i=sparks.length-1;i>=0;i--){
+  let p=sparks[i];
+  p.x+=p.vx;
+  p.y+=p.vy;
+  p.vy+=.035;
+  p.life-=.012;
+
+  ctx.globalAlpha=Math.max(0,p.life);
+  ctx.fillStyle=`hsl(${p.hue},100%,75%)`;
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,2,0,Math.PI*2);
+  ctx.fill();
+
+  if(p.life<=0)sparks.splice(i,1);
+ }
+
+ ctx.globalAlpha=1;
+ requestAnimationFrame(draw);
+}
+
+function celebrate(){
+ document.getElementById('scene7').classList.remove('active');
+ document.getElementById('final').classList.add('active');
+ document.getElementById('progress').style.width='100%';
+
+ activeFireworks=true;
+ draw();
+
+ for(let i=0;i<30;i++){
+  setTimeout(()=>{
+   explode(Math.random()*W,Math.random()*H*.7);
+  },i*200);
+ }
+
+ floatEmotions(65);
+}
+
+// AMBIENT MUSIC
+let audioContext=null;
+let musicTimer=null;
+let musicEnabled=false;
+
+function musicToggle(){
+ const btn=document.getElementById('music');
+
+ if(musicEnabled){
+  clearInterval(musicTimer);
+  if(audioContext)audioContext.close();
+  audioContext=null;
+  musicEnabled=false;
+  btn.textContent='♫ MUSIC OFF';
+  return;
+ }
+
+ const AC=window.AudioContext||window.webkitAudioContext;
+ if(!AC)return;
+
+ audioContext=new AC();
+ audioContext.resume();
+ musicEnabled=true;
+ btn.textContent='♫ MUSIC ON';
+
+ const notes=[261.6,329.6,392,440,493.9,392];
+
+ function playNote(){
+  if(!audioContext)return;
+
+  const t=audioContext.currentTime;
+  const osc=audioContext.createOscillator();
+  const gain=audioContext.createGain();
+
+  osc.type='sine';
+  osc.frequency.value=notes[Math.floor(Math.random()*notes.length)];
+
+  gain.gain.setValueAtTime(.0001,t);
+  gain.gain.exponentialRampToValueAtTime(.035,t+.3);
+  gain.gain.exponentialRampToValueAtTime(.0001,t+3);
+
+  osc.connect(gain);
+  gain.connect(audioContext.destination);
+  osc.start(t);
+  osc.stop(t+3.1);
+ }
+
+ playNote();
+ musicTimer=setInterval(playNote,2200);
+}
+
+</script>
+
+</body>
+</html>
