@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080611">
-<title>For Nadu Bainchod ❤️</title>
+<meta name="theme-color" content="#090614">
+<title>A Story of Friendship ❤️</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
@@ -12,7 +12,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 
 body{
- background:#080611;
+ background:#090614;
  color:white;
  font-family:Poppins,sans-serif;
  overflow:hidden;
@@ -32,12 +32,13 @@ body{
  width:450px;height:450px;
  border-radius:50%;
  filter:blur(110px);
- opacity:.2;
+ opacity:.23;
  animation:aurora 9s ease-in-out infinite alternate;
 }
-.a1{background:#9a35ff;top:-200px;left:-150px}
+
+.a1{background:#9235ff;top:-200px;left:-150px}
 .a2{background:#ff398e;bottom:-230px;right:-150px;animation-delay:3s}
-.a3{background:#4c51ff;top:40%;left:45%;animation-delay:5s}
+.a3{background:#414dff;top:40%;left:45%;animation-delay:5s}
 
 @keyframes aurora{
  to{transform:translate(100px,80px) scale(1.3)}
@@ -46,7 +47,7 @@ body{
 .star{
  position:absolute;
  width:2px;height:2px;
- background:#fff;
+ background:white;
  border-radius:50%;
  box-shadow:0 0 8px white;
  animation:twinkle 2s infinite alternate;
@@ -73,7 +74,7 @@ body{
  position:fixed;
  top:0;left:0;
  width:0;height:3px;
- background:linear-gradient(90deg,#b46bff,#ff85bc,#f5d18d);
+ background:linear-gradient(90deg,#b46bff,#ff85bc,#f5d38d);
  z-index:20;
  transition:width 1s;
 }
@@ -97,7 +98,7 @@ body{
 
 .scene.active{
  display:block;
- animation:sceneIn 1.3s cubic-bezier(.2,.7,.2,1) both;
+ animation:sceneIn 1.2s ease both;
 }
 
 @keyframes sceneIn{
@@ -176,7 +177,7 @@ body{
 
 .story{
  font-family:'Cormorant Garamond',serif;
- font-size:30px;
+ font-size:clamp(25px,7vw,35px);
  line-height:1.5;
  color:#ffe3f6;
 }
@@ -198,10 +199,7 @@ body{
  transition:.3s;
 }
 
-.btn:hover{
- transform:translateY(-4px);
- box-shadow:0 0 40px #d86cff99;
-}
+.btn:active{transform:scale(.95)}
 
 .glass{
  background:linear-gradient(140deg,#ffffff12,#ffffff03);
@@ -217,7 +215,7 @@ body{
  font-size:clamp(25px,7vw,39px);
  color:#ffe5f6;
  line-height:1.5;
- min-height:100px;
+ min-height:110px;
 }
 
 .gift{
@@ -291,7 +289,8 @@ body{
 #fireworks{
  position:fixed;
  inset:0;
- width:100%;height:100%;
+ width:100%;
+ height:100%;
  z-index:10;
  pointer-events:none;
 }
@@ -314,6 +313,7 @@ body{
  .scene{padding-top:30px}
  .btn{margin-top:20px}
 }
+
 </style>
 </head>
 
@@ -332,7 +332,8 @@ body{
 
 <div id="app">
 
-<!-- SCENE 1 -->
+<!-- SCENE 1 : CINEMATIC START -->
+
 <section class="scene active" id="scene1">
 
  <div class="overline">A moment • A feeling • A story</div>
@@ -345,7 +346,7 @@ body{
 
  <p class="sub">
  But some stories are too beautiful<br>
- to end. 🥺
+ to end. 🥺❤️
  </p>
 
  <button class="btn" onclick="go(2)">
@@ -354,7 +355,9 @@ body{
 
 </section>
 
-<!-- SCENE 2 -->
+
+<!-- SCENE 2 : EMOTIONS -->
+
 <section class="scene" id="scene2">
 
  <div class="overline">Somewhere in the universe...</div>
@@ -365,14 +368,18 @@ body{
 
  <p class="sub">
  Some people become memories<br>
- that time cannot erase.
+ that time cannot erase. 🥹
  </p>
 
- <button class="btn" onclick="go(3)">NEXT CHAPTER →</button>
+ <button class="btn" onclick="go(3)">
+ NEXT CHAPTER →
+ </button>
 
 </section>
 
-<!-- SCENE 3 -->
+
+<!-- SCENE 3 : FEELINGS -->
+
 <section class="scene" id="scene3">
 
  <div class="overline">A beautiful feeling</div>
@@ -386,11 +393,15 @@ body{
  even when things get difficult.
  </div>
 
- <button class="btn" onclick="go(4)">CONTINUE ♡</button>
+ <button class="btn" onclick="go(4)">
+ CONTINUE ♡
+ </button>
 
 </section>
 
-<!-- SCENE 4 -->
+
+<!-- SCENE 4 : MEMORIES -->
+
 <section class="scene" id="scene4">
 
  <div class="overline">A thousand little moments</div>
@@ -409,11 +420,15 @@ body{
 
  </div>
 
- <button class="btn" onclick="go(5)">THERE IS MORE... 🥹</button>
+ <button class="btn" onclick="go(5)">
+ THERE IS MORE... 🥹
+ </button>
 
 </section>
 
-<!-- SCENE 5 -->
+
+<!-- SCENE 5 : FRIENDSHIP -->
+
 <section class="scene" id="scene5">
 
  <div class="overline">Beyond every argument</div>
@@ -430,11 +445,15 @@ body{
  but because the bond was worth keeping.
  </p>
 
- <button class="btn" onclick="go(6)">ONE LAST SURPRISE ✨</button>
+ <button class="btn" onclick="go(6)">
+ ONE LAST SURPRISE ✨
+ </button>
 
 </section>
 
-<!-- SCENE 6 -->
+
+<!-- SCENE 6 : GIFT -->
+
 <section class="scene" id="scene6">
 
  <div class="overline">A little something from the heart</div>
@@ -443,7 +462,7 @@ body{
 
  <p class="sub">
  Some feelings are better expressed<br>
- through a little surprise.
+ through a little surprise. ❤️
  </p>
 
  <span class="gift" onclick="giftOpen()">🎁</span>
@@ -454,7 +473,9 @@ body{
 
 </section>
 
-<!-- SCENE 7 -->
+
+<!-- SCENE 7 : REVEAL -->
+
 <section class="scene" id="scene7">
 
  <div class="overline">A new chapter begins...</div>
@@ -465,7 +486,7 @@ body{
 
  <p class="sub">
  A brand new beginning is waiting.<br>
- Are you ready?
+ Are you ready? 🥹
  </p>
 
  <button class="btn" onclick="celebrate()">
@@ -474,7 +495,9 @@ body{
 
 </section>
 
-<!-- FINAL SCENE -->
+
+<!-- FINAL : COMPLETE WISH -->
+
 <section class="scene" id="final">
 
  <div class="overline">A new chapter • A beautiful friendship</div>
@@ -487,33 +510,39 @@ body{
  🎆 ✨ 🥂 ❤️
  </div>
 
- <h2 style="font-family:'Cormorant Garamond';font-size:30px;color:#ffc0e3">
- For My Nadu Bainchod 🥹
- </h2>
-
- <p style="margin-top:12px">
- Another year, another chapter,<br>
+ <p>
+ New year, new memories,<br>
  but the same crazy friendship! ❤️
  </p>
 
  <div class="letter">
 
- <h2>To My Favourite Nadu Bainchod 😭❤️</h2>
+ <h2>To My Favourite Person 😭❤️</h2>
 
- <p>Happy New Year madarchod 😒
+ <p>🌙✨ HAPPY NEW YEAR MADARCHOD! 😒😭❤️
 
-Koto jhogra hoise, koto bar friendship sesh hote hoteo hoy nai, koto kichu hoise, but shesh porjonto amra ekhono eksathei achi 🙂 🙌🏻
+Koto jhogra hoise, koto bar friendship sesh hote hoteo sesh hoy nai, koto rag, oviman, misunderstanding hoise...!! 😭💔 But shesh porjonto eto kichur poreo amra ekhono eksathei achi. 🙂🫂❤️
 
-Jani ami toke sobsomoy ulta palta kotha bole birokto kori, majhe majhe tor matha kharap kore dei, but ki ar korbi, amk sojjo kora chara tor ar kono way nai hehe...!!🙂
+Jani ami toke sobsomoy ulta palta kotha bole birokto kori, majhe majhe tor matha kharap kore dei, tor patience er test nei...!! 😭😂 But ki ar korbi, amk sojjo kora chara tor ar kono way nai hehe...!! 😌🤌🏻💗
 
-Anyway, notun bochore valo thakis, sustho thakis, life e onek kichu achieve koris. Tor sob iccha puron hok. Ar ei notun bochor o amar faltu kotha shonar dhoirjo ta jeno tor thake. 😭
+Anyway, notun bochore onek valo thakis, sustho thakis, always happy thakis. Tor life e onek success ashuk, tor sob iccha, sob shopno ek ek kore puron hok. Allah tor protita valo chawa kobul korun. 🥹🤲🏻❤️
 
-Jai hok, amader jhogra, rag, oviman sobkichur poreo friendship ta emon e thakuk. Notun bochoreo amar ei paglamigula sojjo koris 🙂🫶🏻
+Ar haan, ei notun bochoreo amar faltu kotha, paglamি ar nonstop jhamela shonar dhoirjo jeno tor thake. Karon ami to ar eto sohoje change hobo na!! 😭🤣
 
-Happy New Year once again, madarchod! 😭❤️</p>
+Jai hok, amader jhogra, rag, oviman, block-unblock, kotha bola bondho kore deya—sobkichur poreo amader friendship ta jeno emoni thake. Somoy bodlak, bochor bodlak, kintu amader ei paglamigula jeno kokhono na bodlay. 🥺🫶🏻💞
+
+Hoyto sobsomoy valo kore bujhiye bolte pari na, but tor moto ekta manush amar life e ache eta definitely special. ❤️‍🩹🫂
+
+Onek jhogra korbo, onek birokto korbo, majhe majhe ragabo, but friendship ta chere jash na plzzzz!! 😭🙏🏻💗
+
+So, once again...
+
+🎆 HAPPY NEW YEAR 2027 🎆
+
+Valo thakis, hashikhushi thakis, ar amar ei paglamigula sara bochor sojjo koris!! 😭😂❤️</p>
 
  <div class="signature">
- Always keep smiling, Nadu... 🥹💗
+ Your Nadu Bainchod 🙂🙏🏻❤️
  </div>
 
  </div>
@@ -534,9 +563,11 @@ Happy New Year once again, madarchod! 😭❤️</p>
 
 </div>
 
+
 <script>
 
 // STARRY SKY
+
 const universe=document.getElementById('universe');
 
 for(let i=0;i<110;i++){
@@ -548,72 +579,111 @@ for(let i=0;i<110;i++){
  universe.appendChild(s);
 }
 
+
 // FLOATING EMOTIONS
-const emojis=['💗','✨','🌹','💕','🦋','❤️','🌸','💫'];
+
+const emojis=['💗','✨','🌹','💕','🦋','❤️','🌸','💫','🥹'];
 
 function floatEmotions(count=12){
+
  for(let i=0;i<count;i++){
+
   let e=document.createElement('div');
+
   e.className='floating';
   e.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+
   e.style.left=Math.random()*100+'%';
   e.style.fontSize=(15+Math.random()*22)+'px';
   e.style.animationDuration=(6+Math.random()*7)+'s';
+
   universe.appendChild(e);
+
   setTimeout(()=>e.remove(),14000);
  }
 }
 
 setInterval(()=>floatEmotions(3),1100);
 
+
 // TYPEWRITER
+
 const sentence="And somehow... some people become a part of our lives in ways we never expected. ❤️";
+
 let typed=false;
 
 function typeText(){
+
  if(typed)return;
  typed=true;
+
  let i=0;
  let el=document.getElementById('type1');
+
  let timer=setInterval(()=>{
+
   el.textContent=sentence.substring(0,i);
   i++;
+
   if(i>sentence.length)clearInterval(timer);
+
  },65);
 }
 
-// SCENE CONTROL
+
+// SCENE TRANSITIONS
+
 let active=1;
+let changing=false;
 
 function go(n){
+
+ if(changing)return;
+ changing=true;
+
  let old=document.getElementById('scene'+active);
+
  old.classList.add('fade');
 
  setTimeout(()=>{
+
   old.classList.remove('active','fade');
+
   active=n;
 
   document.getElementById('scene'+n).classList.add('active');
+
   document.getElementById('progress').style.width=(n/8*100)+'%';
 
   if(n===2)typeText();
+
   floatEmotions(15);
 
- },500);
+  window.scrollTo(0,0);
 
- window.scrollTo(0,0);
+  changing=false;
+
+ },500);
 }
 
-// GIFT
+
+// GIFT OPEN
+
 function giftOpen(){
+
  let g=document.querySelector('.gift');
+
  g.style.transform='scale(1.7) rotate(20deg)';
  g.style.transition='1s';
+
  floatEmotions(40);
+
  setTimeout(()=>go(7),900);
 }
 
+
 // FIREWORKS
+
 const canvas=document.getElementById('fireworks');
 const ctx=canvas.getContext('2d');
 
@@ -622,105 +692,153 @@ let sparks=[];
 let activeFireworks=false;
 
 function resize(){
+
  W=canvas.width=window.innerWidth;
  H=canvas.height=window.innerHeight;
+
 }
 
 resize();
+
 window.addEventListener('resize',resize);
 
+
 function explode(x,y){
+
  for(let i=0;i<85;i++){
+
   let angle=Math.random()*Math.PI*2;
   let speed=Math.random()*5+1;
 
   sparks.push({
+
    x,y,
+
    vx:Math.cos(angle)*speed,
    vy:Math.sin(angle)*speed,
+
    life:1,
    hue:Math.random()*360
+
   });
+
  }
 }
 
+
 function draw(){
+
  if(!activeFireworks)return;
 
  ctx.clearRect(0,0,W,H);
 
  for(let i=sparks.length-1;i>=0;i--){
+
   let p=sparks[i];
+
   p.x+=p.vx;
   p.y+=p.vy;
   p.vy+=.035;
   p.life-=.012;
 
   ctx.globalAlpha=Math.max(0,p.life);
+
   ctx.fillStyle=`hsl(${p.hue},100%,75%)`;
+
   ctx.beginPath();
   ctx.arc(p.x,p.y,2,0,Math.PI*2);
   ctx.fill();
 
   if(p.life<=0)sparks.splice(i,1);
+
  }
 
  ctx.globalAlpha=1;
+
  requestAnimationFrame(draw);
 }
 
+
+// FINAL CELEBRATION
+
 function celebrate(){
+
  document.getElementById('scene7').classList.remove('active');
+
  document.getElementById('final').classList.add('active');
+
  document.getElementById('progress').style.width='100%';
 
  activeFireworks=true;
+
  draw();
 
  for(let i=0;i<30;i++){
+
   setTimeout(()=>{
-   explode(Math.random()*W,Math.random()*H*.7);
+
+   explode(
+    Math.random()*W,
+    Math.random()*H*.7
+   );
+
   },i*200);
+
  }
 
  floatEmotions(65);
 }
 
+
 // AMBIENT MUSIC
+
 let audioContext=null;
 let musicTimer=null;
 let musicEnabled=false;
 
 function musicToggle(){
+
  const btn=document.getElementById('music');
 
  if(musicEnabled){
+
   clearInterval(musicTimer);
+
   if(audioContext)audioContext.close();
+
   audioContext=null;
   musicEnabled=false;
+
   btn.textContent='♫ MUSIC OFF';
+
   return;
  }
 
  const AC=window.AudioContext||window.webkitAudioContext;
+
  if(!AC)return;
 
  audioContext=new AC();
+
  audioContext.resume();
+
  musicEnabled=true;
+
  btn.textContent='♫ MUSIC ON';
 
  const notes=[261.6,329.6,392,440,493.9,392];
 
  function playNote(){
+
   if(!audioContext)return;
 
   const t=audioContext.currentTime;
+
   const osc=audioContext.createOscillator();
   const gain=audioContext.createGain();
 
   osc.type='sine';
+
   osc.frequency.value=notes[Math.floor(Math.random()*notes.length)];
 
   gain.gain.setValueAtTime(.0001,t);
@@ -729,12 +847,16 @@ function musicToggle(){
 
   osc.connect(gain);
   gain.connect(audioContext.destination);
+
   osc.start(t);
   osc.stop(t+3.1);
+
  }
 
  playNote();
+
  musicTimer=setInterval(playNote,2200);
+
 }
 
 </script>
